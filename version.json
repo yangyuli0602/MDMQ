@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "date": "2026-12-08",
+  "version": "1.5.1",
+  "date": "2026-12-09",
   "page_url": "https://github.com/yangyuli0602/MDMQ/releases/latest",
-  "size": 143194033,
-  "notes": "MDMQ v1.5.0 更新说明（2026-12-08）\n\n【查询页】\n1. 新增「查询前500行」按钮：不必再手写 LIMIT，点一下只看前 500 行，原 SQL 保持不变。\n2. 查询结果状态栏显示实际行数：预览 500 行时同步统计本次查询的总行数，不再只显示 500。\n3. 复制表头内容增加元信息：数据源文件名、表名、数据库类型与版本（DuckDB / SQLite），发给别人可复现。\n\n【导入稳定性】\n4. 修复大 YXDB 文件卡在检查界面：E2 格式不再统计全文件行数，25GB 文件预览秒过。\n5. 标题型 CSV（前若干行是报表标题）嗅探失败时改为按单列文本读入，不报错、不卡顿，数据一行不丢。",
+  "size": 141429242,
+  "notes": "MDMQ v1.5.1 更新说明（2026-12-09）\n\n1. 修复 SQL 末尾带分号+注释（如 \"; -- 管理费用\"）导致查询不显示实际行数、导出报错的问题。\n2. 「查询前500行」按钮改为独立查询当前表：不再依赖上方 SQL 框，框内空着或写乱都能一键查看表的前 500 行。\n3. 优化安装包：剔除约 620 个编译残留文件（C/C++ 头文件、Cython 源码、测试夹具），文件数减少 21%，解压更快；功能不受影响。",
   "download_urls": [
-    "https://api.github.com/repos/yangyuli0602/MDMQ/releases/assets/848358006",
-    "https://github.com/yangyuli0602/MDMQ/releases/download/v1.5.0/MDMQ_v1.5.0_20261208.zip"
+    "https://api.github.com/repos/yangyuli0602/MDMQ/releases/assets/854112596",
+    "https://github.com/yangyuli0602/MDMQ/releases/download/v1.5.1/MDMQ_v1.5.1_20261209.zip"
   ]
 }
